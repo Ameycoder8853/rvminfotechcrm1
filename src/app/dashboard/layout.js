@@ -39,7 +39,7 @@ export default function DashboardLayout({ children }) {
         {/* Top Header */}
         <header className="flex h-16 items-center justify-between border-b border-gray-200 bg-white px-6">
           <h1 className="text-xl font-semibold text-gray-800">Dashboard</h1>
-          <UserButton afterSignOutUrl="/" />
+          <UserButton fallbackRedirectUrl="/" />
         </header>
 
         {/* Page Content */}
